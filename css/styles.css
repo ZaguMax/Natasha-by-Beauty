@@ -265,7 +265,7 @@ article button:hover {
 
 .duo img {
   width: 100%;
-  height: 300px;
+  aspect-ratio: 4 / 5; /* fotos verticales */
   object-fit: cover;
   border-radius: 18px;
 }
@@ -457,10 +457,6 @@ header .lead + p {
   .frame {
     gap: 16px;
     padding: 32px 18px;
-  }
-
-  .duo img {
-    height: 230px;
   }
 
   .deco,
